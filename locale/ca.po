@@ -201,3 +201,19 @@ msgstr "Condicio de venda"
 msgctxt "view:typified.description:"
 msgid "Sale Terms"
 msgstr "Condicions de venda"
+
+msgctxt "model:sale.line-typified.description,string:"
+msgid "Sale Line - Typified Description"
+msgstr "Línia de venda - Descripció tipificada"
+
+msgctxt "model:sale.order-typified.description,string:"
+msgid "Sale Order - Typified Description"
+msgstr "Venda - Descripció tipificada"
+
+msgctxt "model:typified.description,string:"
+msgid "Typified Description"
+msgstr "Descripció tipificada"
+
+msgctxt "model:typified.description.category,string:"
+msgid "Typified Description Category"
+msgstr "Categoria de descripció tipificada"
